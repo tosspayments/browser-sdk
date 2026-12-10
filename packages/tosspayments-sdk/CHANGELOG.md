@@ -1,5 +1,11 @@
 # Change Log
 
+## 2.11.0
+
+### Minor Changes
+
+- 8231691: standard-public-interfaces 타입을 2.22.2 에서 2.24.5 로 갱신합니다.
+
 ## 2.10.0
 
 ### Minor Changes
